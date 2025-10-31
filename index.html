@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUICKBREIFER - Text Summarizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-file-alt"></i> QUICKBREIFER</h1>
+        <p>Summarize your text quickly and easily!</p>
+        <button id="dark-mode-toggle"><i class="fas fa-moon"></i> Dark Mode</button>
+    </header>
+    <main>
+        <div class="container">
+            <div class="box">
+                <label for="input-text"><i class="fas fa-edit"></i> Input Text</label>
+                <textarea id="input-text" placeholder="Paste your text here..."></textarea>
+                <div class="stats" id="input-stats">0 words | 0 characters</div>
+            </div>
+            <div class="box">
+                <label for="output-text"><i class="fas fa-file-text"></i> Summary</label>
+                <textarea id="output-text" placeholder="Summary will appear here..." readonly></textarea>
+                <div class="stats" id="output-stats">0 words | 0 characters</div>
+                <button id="copy-btn"><i class="fas fa-copy"></i> Copy Summary</button>
+            </div>
+        </div>
+        <button id="summarize-btn"><i class="fas fa-play"></i> Summarize</button>
+        <div id="loading" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Summarizing...</div>
+        <div class="options">
+            <label><input type="checkbox" id="use-api"> Use AI API (requires key)</label>
+            <input type="text" id="api-key" placeholder="Enter Hugging Face API key" style="display: none;">
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
